@@ -1,0 +1,17 @@
+# Compiled binary
+monitor
+
+# macOS files
+.DS_Store
+
+# Object files
+*.o
+*.a
+*.so
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
